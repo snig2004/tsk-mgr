@@ -1,26 +1,37 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-primary: #22c55e;
+  --color-background-light: #f6f7f8;
+  --color-background-dark: #101922;
+
+  --font-display: Inter, sans-serif;
+
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Custom Utilities */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  /* Preferred icon size */
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.checkbox-custom:checked {
+  background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDAekOIp4kRoeccvJl3lVKpNLDb_da3ePC3uVhNRK_vrV6H0xrhNxAcbngaW6oR8aWxvk2whF6YqKrlcKGryIYGqcX42EsRyb8rHnm-Rupn43ZEs3nRdomEEedUohJsyHYTjR9eMDPjeu45xA1T9Zi0xisvLVBsUH6UuM9sFV9u8jmXH_fAmqgqso0h_TPZHUwaZCOlA7B_k3DVABwnWUqGFtw3ms1lRgK6YIdc2TV_lfY0lo9JbKwQHQWNSKzDU1gTflMBBXVAFsU);
+  background-size: cover;
+  background-color: transparent;
 }
